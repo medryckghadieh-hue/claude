@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "n8n-mcp": {
+      "type": "http",
+      "url": "https://n8n.gogroth.com/mcp-server/http",
+      "headers": {
+        "Authorization": "Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJkZjZhYTZkMy0wZjQ4LTRlYWEtODE2OC0zOTFlNWE2Mjc2NjEiLCJpc3MiOiJuOG4iLCJhdWQiOiJtY3Atc2VydmVyLWFwaSIsImp0aSI6IjQ3MjU1OTQ2LTg5ZGMtNDIyZC1iMDNkLWE3MTNjMTQ4NWZmOCIsImlhdCI6MTc4MTgxOTc2N30.X7CFW-n9ARNkIjG03c6a9sFZGA65KgdaKp-xO78N8dw"
+      }
+    }
+  }
+}
